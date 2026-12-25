@@ -4,7 +4,7 @@
 
 | Dosya | Oyun |
 |---|---|
-| `oyun/taboo.json` | Taboo |
+| `oyun/yasak_kelime.json` | Yasak Kelime |
 | `oyun/dogruluk_cesaret.json` | Doğruluk mu Cesaret mi |
 | `oyun/bilgi.json` | Bilgi Düellosu |
 | `oyun/kampus_fethi.json` | Kampüs Fethi |
@@ -22,7 +22,7 @@ Bozuk bir dosya uygulamayı bozmaz; telefon elindeki son sağlam içerikle devam
 
 - `bilgi.json`: `id`, `k` kategori, `s` soru, `c` dört seçenek, `d` doğru seçeneğin sırası (0-3)
 - `kampus_fethi.json`: yukarıdakilere ek olarak `z` zorluk (1-3) ve `a` kısa açıklama
-- `taboo.json`: `k` kelime, `y` yasak kelimeler (en az 3), `z` zorluk
+- `yasak_kelime.json`: `k` kelime, `y` yasak kelimeler (en az 3), `z` zorluk
 - `dogruluk_cesaret.json`: `id`, `tur` (`DOGRULUK` / `CESARET`), `mod`, `metin`
 - `kelimeler.json`: büyük harfle, beş harfli kelimeler
 
