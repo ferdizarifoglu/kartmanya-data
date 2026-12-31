@@ -8,7 +8,10 @@
 | `oyun/dogruluk_cesaret.json` | Doğruluk mu Cesaret mi |
 | `oyun/bilgi.json` | Bilgi Düellosu |
 | `oyun/kampus_fethi.json` | Kampüs Fethi |
-| `oyun/kelimeler.json` | Kelime Avı (beş harfli kelimeler) |
+| `oyun/kelimeler.json` | Kelime Avı (beş harfli kelimeler ve ipuçları) |
+| `oyun/birlestir.json` | Kelime Birleştirme (bölümler) |
+
+Her dosyanın on dili vardır: sonu eksiz olan Türkçe; `_en`, `_de`, `_es`, `_fr`, `_it`, `_pt`, `_ru`, `_id`, `_az` ötekilerdir.
 
 ## Soru eklemek
 
@@ -24,6 +27,7 @@ Bozuk bir dosya uygulamayı bozmaz; telefon elindeki son sağlam içerikle devam
 - `kampus_fethi.json`: yukarıdakilere ek olarak `z` zorluk (1-3) ve `a` kısa açıklama
 - `yasak_kelime.json`: `k` kelime, `y` yasak kelimeler (en az 3), `z` zorluk
 - `dogruluk_cesaret.json`: `id`, `tur` (`DOGRULUK` / `CESARET`), `mod`, `metin`
-- `kelimeler.json`: büyük harfle, beş harfli kelimeler
+- `kelimeler.json`: büyük harfle, beş harfli `kelimeler`; `ipuclari` içinde "tür|açıklama"
+- `birlestir.json`: `h` harfler, `k` bulmacadaki kelimeler (kelime, satır, sütun, yön), `b` ek kelimeler
 
 [Gizlilik politikası](GIZLILIK.md) · © Rahan Yazılım
