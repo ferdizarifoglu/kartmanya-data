@@ -11,7 +11,7 @@
 | `oyun/kelimeler.json` | Kelime Avı (beş harfli kelimeler ve ipuçları) |
 | `oyun/birlestir.json` | Kelime Birleştirme (bölümler) |
 
-Her dosyanın on dili vardır: sonu eksiz olan Türkçe; `_en`, `_de`, `_es`, `_fr`, `_it`, `_pt`, `_ru`, `_id`, `_az` ötekilerdir.
+Her dosyanın on beş dili vardır: sonu eksiz olan Türkçe; `_en`, `_de`, `_es`, `_fr`, `_it`, `_pt`, `_ru`, `_id`, `_az`, `_uk`, `_pl`, `_nl`, `_ro`, `_ar` ötekilerdir.
 
 ## Soru eklemek
 
